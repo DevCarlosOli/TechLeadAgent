@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <BlazorDisableThrowNavigationException>true</BlazorDisableThrowNavigationException>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ColorCode.HTML" Version="2.0.15" />
+    <PackageReference Include="Markdig" Version="1.3.2" />
+    <PackageReference Include="Markdown.ColorCode" Version="3.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TechLeadAgente.Application\TechLeadAgente.Application.csproj" />
+    <ProjectReference Include="..\TechLeadAgente.Infrastructure\TechLeadAgente.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

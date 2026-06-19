@@ -1,0 +1,15 @@
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\bin\Debug\net10.0\TechLeadAgente.Application.deps.json
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\bin\Debug\net10.0\TechLeadAgente.Application.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\bin\Debug\net10.0\TechLeadAgente.Application.pdb
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\bin\Debug\net10.0\TechLeadAgente.Domain.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\bin\Debug\net10.0\TechLeadAgente.Domain.pdb
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\TechLeadAgente.Application.csproj.AssemblyReference.cache
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\TechLeadAgente.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\TechLeadAgente.Application.AssemblyInfoInputs.cache
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\TechLeadAgente.Application.AssemblyInfo.cs
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\TechLeadAgente.Application.csproj.CoreCompileInputs.cache
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\TechLead.49ED8A34.Up2Date
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\TechLeadAgente.Application.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\refint\TechLeadAgente.Application.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\TechLeadAgente.Application.pdb
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Application\obj\Debug\net10.0\ref\TechLeadAgente.Application.dll

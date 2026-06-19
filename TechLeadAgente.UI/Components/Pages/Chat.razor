@@ -1,0 +1,177 @@
+﻿@page "/chat"
+@using Microsoft.AspNetCore.Components.Web
+@rendermode InteractiveServer
+@using TechLeadAgente.Application.UseCases
+@using TechLeadAgente.Domain.Entities
+@using TechLeadAgente.Domain.Repositories
+@inject CodeReviewUseCase ReviewUseCase
+@inject IChatRepository ChatRepository
+
+<div class="flex h-screen bg-[#0b0f19] text-gray-200 font-sans overflow-hidden mb-4">
+    <aside class="w-80 bg-[#131a2c] border-r border-gray-800 flex flex-col p-4 justify-between">
+        <div>
+            <div class="flex items-center gap-3 mb-6 px-2 text-blue-500">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+                </svg>
+                <h1 class="font-bold text-lg text-white">Tech Lead Agent</h1>
+            </div>
+
+            <button @onclick="CriarNovaSessao" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 px-4 rounded-xl transition shadow-lg mb-4">
+                + Nova Revisão
+            </button>
+
+            <div class="space-y-1 overflow-y-auto max-h-[calc(100vh-200px)]">
+                @foreach (var sessao in ListaSessoes) {
+                    <div @onclick="() => SelecionarSessao(sessao.Id)"
+                         class="p-3 rounded-xl border text-sm cursor-pointer flex items-center gap-2 transition
+                        @(SessaoId == sessao.Id ? "bg-gray-800/80 border-gray-700 text-white font-medium" : "bg-transparent border-transparent text-gray-400 hover:bg-gray-800/30 hover:text-gray-200")">
+                        <svg class="w-4 h-4 flex-shrink-0 @(SessaoId == sessao.Id ? "text-blue-400" : "text-gray-500")" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                        </svg>
+                        <span class="truncate">Revisão #@sessao.Id - @sessao.Titulo</span>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <div class="pt-4 border-t border-gray-800">
+            <div class="text-xs text-gray-500 text-center font-mono">
+                Status: Ollama Conectado
+            </div>
+        </div>
+    </aside>
+
+    <main class="flex-1 flex flex-col justify-between">
+        <header class="h-16 border-b border-gray-800 flex items-center px-6 bg-[#131a2c]/30 backdrop-blur-sm">
+            <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                <h2 class="font-semibold text-sm">Análise Atual: @TituloSessaoAtiva</h2>
+            </div>
+        </header>
+
+        <div class="flex-1 overflow-y-auto p-6 space-y-4">
+            @if (!Mensagens.Any()) {
+                <div class="h-full flex flex-col items-center justify-center text-gray-500 text-sm gap-2">
+                    <svg class="w-8 h-8 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                    <span>Cole um trecho de código abaixo para iniciar o code review.</span>
+                </div>
+            }
+            else {
+                @foreach (var msg in Mensagens) {
+                    <div class="max-w-3xl flex flex-col p-4 rounded-2xl border transition shadow-sm @(msg.Permissao == "user" ? "bg-gray-800/40 border-gray-700 ml-auto rounded-tr-none" : "bg-[#131a2c] border-gray-800/80 mr-auto rounded-tl-none")">
+                        <span class="text-[10px] font-bold uppercase tracking-wider mb-2 text-gray-500">
+                            @(msg.Permissao == "user" ? "Você (Liderado)" : "Tech Lead IA")
+                        </span>
+                        <RenderizadorMarkdown ConteudoMarkdown="@msg.Conteudo" />
+                    </div>
+                }
+            }
+
+            @if (Carregando) {
+                <div class="flex items-center gap-3 text-sm text-gray-400 bg-[#131a2c] border border-gray-800 w-fit p-4 rounded-2xl rounded-tl-none animate-pulse shadow-md">
+                    <svg class="animate-spin h-4 w-4 text-blue-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <span>O Tech Lead está analisando o seu código...</span>
+                </div>
+            }
+        </div>
+
+        <div class="p-6 bg-gradient-to-t from-[#0b0f19] via-[#0b0f19] to-transparent">
+            <div class="max-w-3xl mx-auto bg-[#131a2c] border border-gray-800 rounded-2xl p-3 flex flex-col gap-2 focus-within:border-blue-500 transition shadow-xl">
+                <textarea @bind="NovoCodigo"
+                          placeholder="Cole o trecho de código C# ou Go aqui para o Code Review..."
+                          rows="4"
+                          class="w-full bg-transparent resize-none text-sm text-gray-200 placeholder-gray-600 focus:outline-none px-2 py-1"></textarea>
+
+                <div class="flex justify-between items-center border-t border-gray-800/60 pt-2 px-1">
+                    <span class="text-[11px] text-gray-600 font-medium font-mono">Stack ativa: Qwen 1.5B</span>
+                    <button @onclick="AnalisarCodigo"
+                            disabled="@(Carregando || string.IsNullOrWhiteSpace(NovoCodigo))"
+                            class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-1.5 px-5 rounded-xl transition text-sm shadow-md">
+                        Analisar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+@code {
+    private long SessaoId { get; set; }
+    private string TituloSessaoAtiva { get; set; } = "";
+    private string NovoCodigo { get; set; } = "";
+    private bool Carregando { get; set; } = false;
+
+    private List<SessaoChat> ListaSessoes { get; set; } = new();
+    private List<MensagemUi> Mensagens { get; set; } = new();
+
+    protected override async Task OnInitializedAsync() {
+        await AtualizarListaDeSessoes();
+
+        // Inicializa com a primeira sessão encontrada ou cria uma se o banco estiver zerado
+        if (ListaSessoes.Any()) {
+            await SelecionarSessao(ListaSessoes.First().Id);
+        }
+        else {
+            await CriarNovaSessao();
+        }
+    }
+
+    private async Task AtualizarListaDeSessoes() {
+        var sessoes = await ChatRepository.GetAllAsync();
+        ListaSessoes = sessoes.ToList();
+    }
+
+    private async Task SelecionarSessao(long id) {
+        SessaoId = id;
+        var sessao = await ChatRepository.GetByIdAsync(id);
+
+        if (sessao != null) {
+            TituloSessaoAtiva = $"Revisão #{sessao.Id} - {sessao.Titulo}";
+            Mensagens = sessao.Mensagens
+                .Select(m => new MensagemUi { Permissao = m.Permissao, Conteudo = m.Conteudo })
+                .ToList();
+        }
+    }
+
+    private async Task CriarNovaSessao() {
+        // Pega a contagem atual + 1 para sugerir um número de revisão amigável no título
+        int proximoNumero = ListaSessoes.Count + 1;
+        var novaSessao = new SessaoChat($"Módulo Técnico v{proximoNumero}");
+
+        var novoId = await ChatRepository.SaveAsync(novaSessao);
+
+        await AtualizarListaDeSessoes();
+        await SelecionarSessao(novoId);
+    }
+
+    private async Task AnalisarCodigo() {
+        if (string.IsNullOrWhiteSpace(NovoCodigo) || Carregando)
+            return;
+
+        Carregando = true;
+        var codigoParaEnviar = NovoCodigo;
+        NovoCodigo = "";
+
+        Mensagens.Add(new MensagemUi { Permissao = "user", Conteudo = codigoParaEnviar });
+
+        try {
+            var resposta = await ReviewUseCase.ExecuteAsync(SessaoId, codigoParaEnviar);
+            Mensagens.Add(new MensagemUi { Permissao = "assistant", Conteudo = resposta });
+        }
+        catch (Exception ex) {
+            Mensagens.Add(new MensagemUi { Permissao = "assistant", Conteudo = $"Erro: {ex.Message}" });
+        }
+        finally {
+            Carregando = false;
+        }
+    }
+
+    public class MensagemUi {
+        public string Permissao { get; set; } = "";
+        public string Conteudo { get; set; } = "";
+    }
+}

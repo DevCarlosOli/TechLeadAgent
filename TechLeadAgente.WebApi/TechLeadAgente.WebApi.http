@@ -1,0 +1,6 @@
+@TechLeadAgente.WebApi_HostAddress = http://localhost:5119
+
+GET {{TechLeadAgente.WebApi_HostAddress}}/
+Accept: application/json
+
+###

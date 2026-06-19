@@ -1,0 +1,17 @@
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\bin\Debug\net10.0\TechLeadAgente.Infrastructure.deps.json
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\bin\Debug\net10.0\TechLeadAgente.Infrastructure.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\bin\Debug\net10.0\TechLeadAgente.Infrastructure.pdb
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\bin\Debug\net10.0\TechLeadAgente.Application.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\bin\Debug\net10.0\TechLeadAgente.Domain.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\bin\Debug\net10.0\TechLeadAgente.Application.pdb
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\bin\Debug\net10.0\TechLeadAgente.Domain.pdb
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\TechLeadAgente.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\TechLeadAgente.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\TechLeadAgente.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\TechLeadAgente.Infrastructure.AssemblyInfo.cs
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\TechLeadAgente.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\TechLead.441084BA.Up2Date
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\TechLeadAgente.Infrastructure.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\refint\TechLeadAgente.Infrastructure.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\TechLeadAgente.Infrastructure.pdb
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.Infrastructure\obj\Debug\net10.0\ref\TechLeadAgente.Infrastructure.dll

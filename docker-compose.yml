@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: ankane/pgvector:latest # Usando a tag latest estável para evitar problemas de manifesto
+    container_name: techlead_db
+    environment:
+      POSTGRES_USER: techlead_admin
+      POSTGRES_PASSWORD: super_secret_password
+      POSTGRES_DB: techlead_agent_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    networks:
+      - techlead_network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U techlead_admin -d techlead_agent_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: techlead_ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - techlead_network
+
+volumes:
+  pgdata:
+    driver: local
+  ollama_data:
+    driver: local
+
+networks:
+  techlead_network:
+    driver: bridge

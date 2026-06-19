@@ -1,0 +1,24 @@
+﻿@using Markdig
+@using Markdown.ColorCode
+
+<div class="markdown-body-custom">
+    @MarkupHtml
+</div>
+
+@code {
+    [Parameter] public string ConteudoMarkdown { get; set; } = "";
+
+    private MarkupString MarkupHtml => new MarkupString(ConverterMarkdownParaHtml(ConteudoMarkdown));
+
+    private string ConverterMarkdownParaHtml(string markdown)
+    {
+        if (string.IsNullOrWhiteSpace(markdown)) return "";
+
+        var pipeline = new MarkdownPipelineBuilder()
+            .UseAdvancedExtensions()
+            .UseColorCode()
+            .Build();
+
+        return Markdown.ToHtml(markdown, pipeline);
+    }
+}

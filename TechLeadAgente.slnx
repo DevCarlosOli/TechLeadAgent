@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="TechLeadAgente.Application/TechLeadAgente.Application.csproj" />
+  <Project Path="TechLeadAgente.Domain/TechLeadAgente.Domain.csproj" />
+  <Project Path="TechLeadAgente.Infrastructure/TechLeadAgente.Infrastructure.csproj" />
+  <Project Path="TechLeadAgente.Tests/TechLeadAgente.Tests.csproj" />
+  <Project Path="TechLeadAgente.UI/TechLeadAgente.UI.csproj" Id="961bb0f3-dcd2-43ef-bd49-06e97e4a6834" />
+  <Project Path="TechLeadAgente.WebApi/TechLeadAgente.WebApi.csproj" />
+</Solution>

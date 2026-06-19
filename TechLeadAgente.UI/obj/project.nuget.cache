@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "dgSpecHash": "oZ/h6XWI7vo=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.UI\\TechLeadAgente.UI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\azure.ai.openai\\2.9.0-beta.1\\azure.ai.openai.2.9.0-beta.1.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\azure.core\\1.51.1\\azure.core.1.51.1.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\colorcode.core\\2.0.15\\colorcode.core.2.0.15.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\colorcode.html\\2.0.15\\colorcode.html.2.0.15.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\dapper\\2.1.79\\dapper.2.1.79.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\markdig\\1.3.2\\markdig.1.3.2.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\markdown.colorcode\\3.0.1\\markdown.colorcode.3.0.1.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\10.0.2\\microsoft.bcl.asyncinterfaces.10.0.2.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.bcl.hashcode\\1.1.1\\microsoft.bcl.hashcode.1.1.1.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.extensions.ai\\10.5.0\\microsoft.extensions.ai.10.5.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\10.5.0\\microsoft.extensions.ai.abstractions.10.5.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.extensions.ai.openai\\10.5.0\\microsoft.extensions.ai.openai.10.5.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.extensions.vectordata.abstractions\\10.1.0\\microsoft.extensions.vectordata.abstractions.10.1.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.semantickernel\\1.77.0\\microsoft.semantickernel.1.77.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.semantickernel.abstractions\\1.77.0\\microsoft.semantickernel.abstractions.1.77.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.semantickernel.connectors.azureopenai\\1.77.0\\microsoft.semantickernel.connectors.azureopenai.1.77.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.semantickernel.connectors.openai\\1.77.0\\microsoft.semantickernel.connectors.openai.1.77.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\microsoft.semantickernel.core\\1.77.0\\microsoft.semantickernel.core.1.77.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\npgsql\\10.0.3\\npgsql.10.0.3.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\openai\\2.10.0\\openai.2.10.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\system.clientmodel\\1.10.0\\system.clientmodel.1.10.0.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\system.memory.data\\10.0.3\\system.memory.data.10.0.3.nupkg.sha512",
+    "C:\\Users\\Carlos.Filho\\.nuget\\packages\\system.numerics.tensors\\10.0.6\\system.numerics.tensors.10.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}
