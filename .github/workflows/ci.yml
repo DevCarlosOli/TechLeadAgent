@@ -1,0 +1,35 @@
+name: CI - Tech Lead Agent
+
+# A esteira roda a cada Push ou Pull Request na branch principal
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+    # 1. Baixa o código do repositório para a máquina virtual do GitHub
+    - name: Checkout do Código
+      uses: actions/checkout@v4
+
+    # 2. Instala o SDK do .NET 10 na máquina virtual
+    - name: Configurar .NET 10
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '10.0.x'
+
+    # 3. Restaura as dependências/pacotes NuGet de todas as camadas
+    - name: Restaurar Pacotes
+      run: dotnet restore
+
+    # 4. Compila a solução inteira para garantir que não há erros de sintaxe
+    - name: Build da Solução
+      run: dotnet build --no-restore --configuration Release
+
+    # 5. O CORAÇÃO DO TDD: Executa todos os testes automatizados
+    - name: Executar Testes Automatizados
+      run: dotnet test --no-build --configuration Release --verbosity normal
