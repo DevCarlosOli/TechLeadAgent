@@ -34,8 +34,40 @@
       "DocumentGroups": [
         {
           "DockedHeight": 609,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 11,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -46,8 +78,7 @@
               "RelativeToolTip": "TechLeadAgente.Infrastructure\\Repositories\\ChatRepository.cs",
               "ViewState": "AgIAAFEAAAAAAAAAAAAuwGIAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T19:06:14.968Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T19:06:14.968Z"
             },
             {
               "$type": "Document",
@@ -59,8 +90,7 @@
               "RelativeToolTip": "TechLeadAgente.Domain\\Repositories\\IChatRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T19:05:55.013Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T19:05:55.013Z"
             },
             {
               "$type": "Document",
@@ -72,8 +102,7 @@
               "RelativeToolTip": "TechLeadAgente.UI\\Components\\Layout\\MainLayout.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-19T18:17:04.926Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T18:17:04.926Z"
             },
             {
               "$type": "Document",
@@ -83,7 +112,7 @@
               "RelativeDocumentMoniker": "TechLeadAgente.UI\\Components\\Pages\\Chat.razor",
               "ToolTip": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.UI\\Components\\Pages\\Chat.razor",
               "RelativeToolTip": "TechLeadAgente.UI\\Components\\Pages\\Chat.razor",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAAAkAAABTAAAAAAAAAA==",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAAFwAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-06-19T17:41:10.894Z",
               "EditorCaption": ""
@@ -98,8 +127,7 @@
               "RelativeToolTip": "TechLeadAgente.UI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-19T17:39:17.715Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T17:39:17.715Z"
             },
             {
               "$type": "Document",
@@ -111,8 +139,7 @@
               "RelativeToolTip": "TechLeadAgente.UI\\Program.cs",
               "ViewState": "AgIAABMAAAAAAAAAAAAAACgAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T17:36:29.207Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T17:36:29.207Z"
             }
           ]
         }

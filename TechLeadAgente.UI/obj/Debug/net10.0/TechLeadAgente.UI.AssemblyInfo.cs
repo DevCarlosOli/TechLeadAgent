@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TechLeadAgente.UI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+596ab847adca54c5e31852a785bac349664231d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("TechLeadAgente.UI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TechLeadAgente.UI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

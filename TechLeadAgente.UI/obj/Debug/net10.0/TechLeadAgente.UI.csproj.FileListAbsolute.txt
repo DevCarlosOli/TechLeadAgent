@@ -115,3 +115,4 @@ C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.UI\obj\Debug\net10.0
 C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.UI\obj\Debug\net10.0\TechLeadAgente.UI.pdb
 C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.UI\obj\Debug\net10.0\TechLeadAgente.UI.genruntimeconfig.cache
 C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.UI\obj\Debug\net10.0\ref\TechLeadAgente.UI.dll
+C:\Users\Carlos.Filho\Desktop\TechLeadAgente\TechLeadAgente.UI\obj\Debug\net10.0\TechLeadAgente.UI.sourcelink.json

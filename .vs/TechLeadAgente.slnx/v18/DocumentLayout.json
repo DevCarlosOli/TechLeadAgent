@@ -3,12 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.ui\\components\\pages\\chat.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|solutionrelative:techleadagente.ui\\components\\pages\\chat.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A5E0D776-D40E-6FD4-8117-67D4E65D04A3}|TechLeadAgente.Application\\TechLeadAgente.Application.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.application\\usecases\\codereviewusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5E0D776-D40E-6FD4-8117-67D4E65D04A3}|TechLeadAgente.Application\\TechLeadAgente.Application.csproj|solutionrelative:techleadagente.application\\usecases\\codereviewusecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|solutionrelative:techleadagente.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A4A3F633-64DC-E351-EF48-C001BE98553A}|TechLeadAgente.Infrastructure\\TechLeadAgente.Infrastructure.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.infrastructure\\repositories\\chatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A4A3F633-64DC-E351-EF48-C001BE98553A}|TechLeadAgente.Infrastructure\\TechLeadAgente.Infrastructure.csproj|solutionrelative:techleadagente.infrastructure\\repositories\\chatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.ui\\components\\pages\\chat.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|solutionrelative:techleadagente.ui\\components\\pages\\chat.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8A7CCCC9-3ADF-2891-754C-A19E3D4BE348}|TechLeadAgente.Domain\\TechLeadAgente.Domain.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.domain\\repositories\\ichatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.ui\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|solutionrelative:techleadagente.ui\\components\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|solutionrelative:techleadagente.ui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{961BB0F3-DCD2-43EF-BD49-06E97E4A6834}|TechLeadAgente.UI\\TechLeadAgente.UI.csproj|c:\\users\\carlos.filho\\desktop\\techleadagente\\techleadagente.ui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -34,24 +38,69 @@
       "DocumentGroups": [
         {
           "DockedHeight": 609,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "CodeReviewUseCase.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.Application\\UseCases\\CodeReviewUseCase.cs",
+              "RelativeDocumentMoniker": "TechLeadAgente.Application\\UseCases\\CodeReviewUseCase.cs",
+              "ToolTip": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.Application\\UseCases\\CodeReviewUseCase.cs",
+              "RelativeToolTip": "TechLeadAgente.Application\\UseCases\\CodeReviewUseCase.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDYAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T14:05:55.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "ChatRepository.cs",
               "DocumentMoniker": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.Infrastructure\\Repositories\\ChatRepository.cs",
               "RelativeDocumentMoniker": "TechLeadAgente.Infrastructure\\Repositories\\ChatRepository.cs",
               "ToolTip": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.Infrastructure\\Repositories\\ChatRepository.cs",
               "RelativeToolTip": "TechLeadAgente.Infrastructure\\Repositories\\ChatRepository.cs",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAuwGIAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-19T19:06:14.968Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "IChatRepository.cs",
               "DocumentMoniker": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.Domain\\Repositories\\IChatRepository.cs",
               "RelativeDocumentMoniker": "TechLeadAgente.Domain\\Repositories\\IChatRepository.cs",
@@ -59,12 +108,11 @@
               "RelativeToolTip": "TechLeadAgente.Domain\\Repositories\\IChatRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-19T19:05:55.013Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T19:05:55.013Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "MainLayout.razor",
               "DocumentMoniker": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.UI\\Components\\Layout\\MainLayout.razor",
               "RelativeDocumentMoniker": "TechLeadAgente.UI\\Components\\Layout\\MainLayout.razor",
@@ -72,12 +120,11 @@
               "RelativeToolTip": "TechLeadAgente.UI\\Components\\Layout\\MainLayout.razor",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-06-19T18:17:04.926Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T18:17:04.926Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Chat.razor",
               "DocumentMoniker": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.UI\\Components\\Pages\\Chat.razor",
               "RelativeDocumentMoniker": "TechLeadAgente.UI\\Components\\Pages\\Chat.razor",
@@ -90,7 +137,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.UI\\appsettings.json",
               "RelativeDocumentMoniker": "TechLeadAgente.UI\\appsettings.json",
@@ -98,12 +145,11 @@
               "RelativeToolTip": "TechLeadAgente.UI\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-19T17:39:17.715Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-19T17:39:17.715Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Carlos.Filho\\Desktop\\TechLeadAgente\\TechLeadAgente.UI\\Program.cs",
               "RelativeDocumentMoniker": "TechLeadAgente.UI\\Program.cs",
